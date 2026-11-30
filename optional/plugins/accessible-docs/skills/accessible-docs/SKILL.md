@@ -67,6 +67,18 @@ find, most important first.
 - A short list of issues, each with where it is and the fix.
 - Rewritten text, alt text or a revised table where you can provide it, in code
   blocks ready to paste.
+- A table in a code block is plain text. Pasting it into Word or Google Docs
+  doesn't make a table, and Markdown pipes ( | ) show as characters. Give a
+  table as tab-separated text, with steps that make a real table with a header
+  row:
+  - **Google Docs:** paste it into Google Sheets, copy the cells, then paste
+    into the Doc and choose **Paste unlinked**. Right-click the top row and
+    choose **Pin header row**.
+  - **Word:** paste it, select it, then **Insert → Table → Convert Text to
+    Table**. On the **Table Design** tab, check **Header Row**. In **Table
+    Properties → Row**, check **Repeat as header row at the top of each page**.
+- Never tell the staff member that pasted text becomes a table, or to "mark a
+  header row" without the steps above.
 - Steps for fixes the staff member makes in the app, for both Google Docs and
   Microsoft Word when relevant (for example, how to apply Heading 1, add alt
   text or check the reading order).

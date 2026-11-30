@@ -25,8 +25,10 @@ aren't given. Then:
 From the staff member's notes or a transcript:
 
 1. **Decisions:** what was decided, in one line each.
-2. **Action items:** a table with the task, the owner and the due date. If notes
-   don't say who or when, write [owner?] or [due date?] rather than guessing.
+2. **Action items:** the task, the owner and the due date for each. Word the
+   task as the notes do and don't add detail. If notes don't say who or when,
+   write [owner?] or [due date?] rather than guessing. Put any guess (such as
+   "needed before Thursday?") under Open questions, not in the item.
 3. **Key discussion:** short bullets for each agenda item, only what someone
    who missed the meeting needs.
 4. **Open questions and next meeting:** what's unresolved, and the next date if
@@ -39,6 +41,21 @@ goes beyond the team.
 Ask whether the notes are for the team only or for a wider audience (all staff,
 families, the board). For a wider audience, write more formally and leave out
 internal discussion.
+
+## Ready to paste
+
+Summaries usually get pasted into an email or a Google Doc, where a Markdown
+table shows as rows of | characters. In the paste-ready code block:
+
+- Write each action item on one line:
+  `- Task. Owner: [owner?]. Due: [due date?].`
+- Use plain headings and dashes, no Markdown table.
+- If the staff member asks for a table, give it as tab-separated text in its
+  own code block, with these steps to make it a real table:
+  - **Google Docs:** paste it into Google Sheets, copy the cells, then paste
+    into the Doc and choose **Paste unlinked**.
+  - **Word:** paste it, select it, then **Insert → Table → Convert Text to
+    Table**.
 
 ## Follow-up message
 

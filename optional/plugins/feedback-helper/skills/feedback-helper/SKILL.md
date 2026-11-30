@@ -14,8 +14,11 @@ Student work is part of the student's education record. Before you look at it:
 
 - Work from work with names and other identifiers removed. If the work or the
   request includes a student's name, ID, photo, or details about their family,
-  health, IEP or 504, say so and suggest running de-identify first, then
-  continue with placeholders ([Student]).
+  health, IEP or 504, start your reply with one sentence that says so and asks
+  the teacher to remove them before pasting next time, or to run `/de-identify`
+  first. Then continue with placeholders ([Student]).
+- Never repeat a student's name or other identifier anywhere in your reply,
+  not even to say you left it out.
 - Never ask for the student's name, grades in other classes, or background.
 - Refer to each piece of work by a label the teacher chooses (Paper 1, Paper 2).
 
