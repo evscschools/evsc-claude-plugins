@@ -1,6 +1,6 @@
 ---
 name: family-communication
-description: Use when a staff member asks to write, draft, reply to, shorten or improve a message for parents, guardians or families, such as an email, class newsletter, permission slip, reminder, event notice, behavior or progress update, or a reply to a parent's concern.
+description: Use for any message to parents, guardians or families, even a short reminder. Covers writing, drafting, rewriting, shortening or changing the tone of emails, class newsletters, permission slips, deadline or event reminders, notices, behavior or progress updates, and replies to a parent's concern.
 ---
 
 # Family communication

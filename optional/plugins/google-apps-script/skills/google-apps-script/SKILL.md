@@ -26,7 +26,7 @@ description: "Use when writing or editing any .gs file for Google Apps Script. E
 - Avoid naming conflicts across files — prefix internal helpers with `_` if they should be treated as private
 
 ### Error Handling
-- Wrap all external API calls (UrlFetchApp, AdminDirectory, SpreadsheetApp on external sheets) in try/catch
+- Wrap all external API calls (UrlFetchApp, MailApp/GmailApp, AdminDirectory, SpreadsheetApp on external sheets) in try/catch
 - `UrlFetchApp.fetch()` throws on network errors — always catch and log; never let an uncaught exception abort a sync mid-batch
 - Use `muteHttpExceptions: true` on fetch options and check `response.getResponseCode()` explicitly
 

@@ -68,6 +68,7 @@ Principles that make instructions work:
 - **Include a short example** when the user's voice or format is particular. Show one, a few lines long, and label it as an example so Claude doesn't copy it word for word.
 - **Only reference files the user said they'll upload**, and use their real names if given. Otherwise, write the section generically or leave it out and suggest what to upload.
 - **Don't invent facts** about the user's business, product or audience. Where something important is unknown, leave a clearly marked placeholder like `[YOUR PRODUCT NAME]` and point it out.
+- **Standards and outside facts:** web search is off in EVSC's Claude, so Claude can't look up standards, policies or current facts. When a project depends on them (for example, Indiana Academic Standards), write instructions that tell Claude to work from standards the user pastes or uploads to the project, and never to cite a standard's code or wording from memory. Suggest uploading them under files.
 - **Match length to need.** A personal writing helper might need 10 lines. A team project with a style guide, workflows and edge cases might need a page. Don't pad a simple one or truncate a complex one.
 ## Step 5: Deliver
  
