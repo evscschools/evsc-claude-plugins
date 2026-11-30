@@ -31,10 +31,12 @@ If the request is clear, draft first and say what you assumed.
   or items to bring.
 - **Warm and respectful.** Assume good intent. Write to a partner in the
   child's education, not to someone in trouble.
-- **Easy to translate.** Avoid idioms, sarcasm and wordplay. Write dates in
-  full (Tuesday, December 2), not 12/2. Many families read messages through a
-  translation tool. If the staff member needs a translated version, the
-  family-translation skill can help.
+- **Easy to translate.** Avoid idioms, sarcasm and wordplay. Many families
+  read messages through a translation tool. If the staff member needs a
+  translated version, the family-translation skill can help.
+- **Dates.** Write dates in full (Tuesday, December 2), not 12/2. If the staff
+  member gives only a weekday ("Friday"), keep the weekday and add [date] for
+  them to fill in. Don't work out the calendar date yourself.
 - **One clear way to respond.** Say how and by when to reply, and give the
   staff member's school contact method as a placeholder if you don't know it:
   [your school email or phone].

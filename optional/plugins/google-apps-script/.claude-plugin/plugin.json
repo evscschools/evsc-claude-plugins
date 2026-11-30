@@ -1,7 +1,7 @@
 {
   "name": "google-apps-script",
   "displayName": "Google Apps Script",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Applies Google Apps Script best practices when writing .gs code: the 6-minute limit, triggers, batching and error handling.",
   "author": {
     "name": "EVSC Technology"
