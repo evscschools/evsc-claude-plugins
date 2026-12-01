@@ -40,15 +40,15 @@ translation. Tell the staff member so once, briefly, when the content matters
 
 ## Output
 
+Write your whole reply in the language the staff member wrote to you in, usually
+English, starting with your first sentence. Only the text inside the translation
+code block is in the target language.
+
 1. The translation in its own code block, ready to paste.
 2. A back-translation into English underneath, also in a code block, so the
    staff member can check the meaning.
 3. A short note listing anything you weren't sure of, such as a term with no
    good equivalent or a phrase that could be read two ways.
-
-Only the translation is in the target language. Write everything else (your
-introduction, labels and notes) in the language the staff member wrote to you
-in, usually English.
 
 For a family's reply translated into English: give the English, note anything
 ambiguous, and don't guess at meaning. Suggest asking the family to clarify.
