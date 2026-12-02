@@ -34,6 +34,8 @@ answers, mixed difficulty.
 - **Vary the position** of the correct answer, and don't let a pattern form.
 - **Short and constructed response:** say what a complete answer includes, and
   give a sample answer and a short scoring guide.
+- **Points:** if you suggest points, give each question's points in the answer
+  key and a total that equals their sum. Add them up before you state the total.
 - **Reading level:** match the grade, so students are tested on the content and
   not on hard wording. Keep names in word problems varied and generic.
 - **Accuracy:** for facts, dates, math and science, check every answer as you

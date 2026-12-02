@@ -1,7 +1,7 @@
 {
   "name": "quiz-builder",
   "displayName": "Quiz Builder",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Writes quizzes, exit tickets and question banks with a separate answer key and mixed difficulty.",
   "author": {
     "name": "EVSC Technology"

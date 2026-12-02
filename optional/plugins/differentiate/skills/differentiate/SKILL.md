@@ -51,7 +51,9 @@ Pick what fits the material. Don't apply everything.
 
 - Label each version clearly (for example, Version A: more support, Version B:
   on level, Version C: extension). Use neutral labels students won't read as
-  rankings if the teacher will hand them out: colors, shapes or letters.
+  rankings if the teacher will hand them out: colors, shapes or letters. Use one
+  kind for every version (all colors, all shapes or all letters), and avoid
+  labels that sound like a rank or reward, such as star, gold, top or advanced.
 - Put each version in its own code block or section so it can be copied
   separately.
 - After the versions, a short note listing what changed in each.
