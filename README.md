@@ -33,4 +33,6 @@ District skills for EVSC staff using Claude Desktop, in two sets:
 
 These skills are instructions only. They don't connect to other services or run code.
 
-Maintained by EVSC Technology. For help, contact the EVSC Technology help desk.
+## Help and feedback
+
+Maintained by EVSC Technology. EVSC staff: for help, feedback or skill requests, contact the EVSC Technology help desk, not GitHub. Please don't post student or staff information here. This repository is public.
