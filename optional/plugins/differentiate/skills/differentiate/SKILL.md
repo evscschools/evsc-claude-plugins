@@ -56,6 +56,13 @@ Pick what fits the material. Don't apply everything.
   labels that sound like a rank or reward, such as star, gold, top or advanced.
 - Put each version in its own code block or section so it can be copied
   separately.
+- Never put a Markdown table in a code block: it pastes as | characters. Give
+  a table (word bank, graphic organizer, sentence frames) as tab-separated text
+  in its own code block, with these steps to make it a real table:
+  - **Google Docs:** paste it into Google Sheets, copy the cells, then paste
+    into the Doc and choose **Paste unlinked**.
+  - **Word:** paste it, select it, then **Insert → Table → Convert Text to
+    Table**.
 - After the versions, a short note listing what changed in each.
 
 ## Student information
