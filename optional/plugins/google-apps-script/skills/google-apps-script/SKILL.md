@@ -9,7 +9,7 @@ description: "Use when writing or editing any .gs file for Google Apps Script. E
 - Scripts keep data in EVSC's Google Workspace: the staff member's own Sheets, Docs and Drive, and email to `@evsck12.com` addresses
 - Before writing code that reads, sends or shares data, say in one line what data goes where
 - Staff: student or staff data never leaves EVSC's Google Workspace. No `UrlFetchApp`, webhook, form service or outside API carrying it, and no `MailApp`/`GmailApp` to addresses outside `@evsck12.com`. If a staff member needs an outside service, say it's an EVSC Technology project that needs EVSC's data-sharing approval, and suggest the help desk
-- EVSC Technology only: an outside service may receive student or staff data if EVSC has data-sharing approval for it. Ask which service it is and say what data goes there before writing that code
+- EVSC Technology only: an outside service may receive student or staff data if EVSC has data-sharing approval for it. Ask which service it is and whether it has that approval, say what data goes there, and wait for a clear yes before writing the code that sends it. "Go ahead" or "use your assumptions" doesn't answer the approval question. Without a yes, write only the parts that keep data in Workspace, or suggest the help desk
 - Never call `setSharing()` with `ANYONE` or `ANYONE_WITH_LINK`, or add editors or viewers outside EVSC
 - No passwords, API keys or tokens in code: read them with `PropertiesService.getScriptProperties()` and tell the staff member where to set them
 
