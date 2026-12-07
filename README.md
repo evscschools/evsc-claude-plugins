@@ -3,7 +3,7 @@
 District skills for EVSC staff using Claude Desktop, in two sets:
 
 - **Required** (`required/`): installed for everyone through the district's Claude setup, so staff don't need to do anything.
-- **Optional** (`optional/`): reviewed by EVSC Technology. Staff choose which to install in Claude Desktop under **Settings → Plugins → Discover → Organization**.
+- **Optional** (`optional/`): reviewed by EVSC Technology. Staff choose which to install in Claude Desktop under **Settings → Customize → Plugins → Discover**.
 
 ## Required skills
 
