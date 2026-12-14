@@ -34,6 +34,8 @@ If the request is clear, draft first and say what you assumed.
 - **Easy to translate.** Avoid idioms, sarcasm and wordplay. Many families
   read messages through a translation tool. If the staff member needs a
   translated version, the family-translation skill can help.
+  TalkingPoints translates messages for families, so a message sent there
+  stays in English.
 - **Dates.** Write dates in full (Tuesday, December 2), not 12/2. If the staff
   member gives only a weekday ("Friday"), keep the weekday and add [date] for
   them to fill in. Don't work out the calendar date yourself.

@@ -14,6 +14,14 @@ translation. Tell the staff member so once, briefly, when the content matters
 
 ## Before you translate
 
+- **Check for TalkingPoints first.** Many EVSC staff send family messages
+  through TalkingPoints, which translates each message into the family's
+  language itself. Unless the staff member has already said where the message
+  is going, ask once, briefly, before translating: will they send it through
+  TalkingPoints? If yes, don't translate. Tell them to paste the English
+  message into TalkingPoints, and offer to make the English clear and simple
+  so it translates well. If no, or it's for a letter, flyer, form or anything
+  printed, translate as below.
 - Confirm the target language. If the staff member names a language with
   regional differences (Spanish, Portuguese, Arabic, Chinese), ask which
   variety only if they know; otherwise use a widely understood form and say so.
