@@ -110,7 +110,7 @@ Skills give Claude specialized know-how, such as building Word, Excel, PowerPoin
  
 - **Match skills to the recurring tasks from Step 1.** Reports, proposals or letters call for the Word or PDF skills. Budgets, trackers or data analysis call for Excel. Decks call for PowerPoint. Brand-sensitive copy calls for a brand or style skill if the user's organization has one. Suggest at most 2 or 3, each with one line on what it adds to *this* project. If nothing fits, suggest nothing, because a list of loosely related skills is just noise.
 - **Check what's already on.** Skills in your own list of available skills are already enabled, so don't tell the user to turn those on. At most, mention that they'll kick in automatically. If the session has a tool that lists or suggests skills the user can add, use it to find real candidates instead of guessing names.
-- **Say where to turn them on:** Settings > Plugins > Discover. Menu names change over time, so if the user can't find something, they can contact EVSC Technology Support on the EVSC Connect website.
+- **Say where to turn them on:** Settings > Customize > Plugins > Discover. Menu names change over time, so if the user can't find something, they can contact EVSC Technology Support on the EVSC Connect website.
 - **Mention that skills are account-wide, not per-project.** Turning one on affects all of the user's chats. That's usually what they want, but they should know.
 There's usually no need to name skills inside the project instructions. Claude uses enabled skills on its own when a task calls for them, so naming them adds lines without changing behavior.
  

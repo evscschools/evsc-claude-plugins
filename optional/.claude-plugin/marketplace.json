@@ -12,18 +12,6 @@
       "description": "Before writing or changing code, scripts or formulas, Claude lists what it will change and waits for your go-ahead."
     },
     {
-      "name": "family-communication",
-      "displayName": "Family Communication",
-      "source": "./plugins/family-communication",
-      "description": "Drafts clear, warm messages for parents and guardians: emails, newsletters, notices and replies to concerns."
-    },
-    {
-      "name": "family-translation",
-      "displayName": "Family Translation",
-      "source": "./plugins/family-translation",
-      "description": "Translates family messages into other languages, keeping names, dates and details exact, with a back-translation to check."
-    },
-    {
       "name": "lesson-planner",
       "displayName": "Lesson Planner",
       "source": "./plugins/lesson-planner",
@@ -58,12 +46,6 @@
       "displayName": "Meeting Notes",
       "source": "./plugins/meeting-notes",
       "description": "Writes agendas and turns meeting notes into decisions, action items and a short summary."
-    },
-    {
-      "name": "accessible-docs",
-      "displayName": "Accessible Docs",
-      "source": "./plugins/accessible-docs",
-      "description": "Checks documents, slides and emails for accessibility and writes alt text, with fixes for Google Docs and Word."
     },
     {
       "name": "sheets-formulas",
