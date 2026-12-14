@@ -47,10 +47,12 @@ community, work out who this is?
   free or reduced lunch, a unique award or event
 - Ages for very young or unusually old students → an age range
 - Teacher names in a class-level example (they narrow it to one classroom)
-- Small groups: in counts, tables or charts, don't show groups small enough that
-  people could be recognized. Common practice is to suppress groups under 10; follow
-  EVSC's rule if it differs, and check that totals can't be used to work out a hidden
-  number.
+- Small groups: in counts, tables or charts, point out any group small enough that
+  people could be recognized (common practice: under 10; follow EVSC's rule if it
+  differs). Suggest ways to handle it, such as combining it with another group,
+  showing "fewer than 10" or leaving it out, and check that totals can't be used to
+  work out a hidden number. In the de-identified version, use "fewer than 10" unless
+  the staff member chose another option, and say so.
 
 **Places identifiers hide in files**
 

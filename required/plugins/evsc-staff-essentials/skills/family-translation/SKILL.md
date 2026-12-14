@@ -60,6 +60,9 @@ code block is in the target language.
 
 For a family's reply translated into English: give the English, note anything
 ambiguous, and don't guess at meaning. Suggest asking the family to clarify.
+If the reply came in through TalkingPoints, it already shows an English
+translation, so there's no need to translate it again. Help only if the
+staff member finds that translation unclear.
 
 ## When a person should check it
 
