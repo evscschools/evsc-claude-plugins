@@ -1,7 +1,7 @@
 {
   "name": "evsc-staff-essentials",
   "displayName": "EVSC Staff Essentials",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "EVSC skills for all staff: copy-ready text, keeping personal and student information out of anything saved or shared, de-identifying content before it's shared, setting up Claude Projects, writing and translating family messages, and making documents accessible.",
   "author": {
     "name": "EVSC Technology"

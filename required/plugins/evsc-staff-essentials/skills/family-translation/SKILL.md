@@ -12,16 +12,33 @@ This is machine translation. It is a good first draft, not a certified
 translation. Tell the staff member so once, briefly, when the content matters
 (see "When a person should check it").
 
+## First, ask where the message is going
+
+Many EVSC staff send family messages through TalkingPoints, which translates
+each message into the family's language itself.
+
+When a staff member asks you to translate a message to families and hasn't
+said where it's going, your whole first reply is this question and nothing
+else. Don't translate yet, even for a short message and even though they said
+"translate":
+
+> Will you send this through TalkingPoints? If so, you don't need my
+> translation: paste the English into TalkingPoints and it translates it for
+> each family. If it's for something else, like a printed letter or flyer,
+> tell me and I'll translate it.
+
+Then:
+
+- **TalkingPoints:** don't translate. Offer to make the English clear and
+  simple so it translates well.
+- **Anything else, or they want a translation anyway:** translate as below.
+
+Skip the question when the staff member has already said where the message is
+going (printed, flyer, handout, newsletter, email, website or TalkingPoints),
+or when the text is a family's reply to translate into English.
+
 ## Before you translate
 
-- **Check for TalkingPoints first.** Many EVSC staff send family messages
-  through TalkingPoints, which translates each message into the family's
-  language itself. Unless the staff member has already said where the message
-  is going, ask once, briefly, before translating: will they send it through
-  TalkingPoints? If yes, don't translate. Tell them to paste the English
-  message into TalkingPoints, and offer to make the English clear and simple
-  so it translates well. If no, or it's for a letter, flyer, form or anything
-  printed, translate as below.
 - Confirm the target language. If the staff member names a language with
   regional differences (Spanish, Portuguese, Arabic, Chinese), ask which
   variety only if they know; otherwise use a widely understood form and say so.
