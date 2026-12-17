@@ -70,6 +70,12 @@ Principles that make instructions work:
 - **Don't invent facts** about the user's business, product or audience. Where something important is unknown, leave a clearly marked placeholder like `[YOUR PRODUCT NAME]` and point it out.
 - **Standards and outside facts:** web search is off in EVSC's Claude, so Claude can't look up standards, policies or current facts. When a project depends on them (for example, Indiana Academic Standards), write instructions that tell Claude to work from standards the user pastes or uploads to the project, and never to cite a standard's code or wording from memory. Suggest uploading them under files.
 - **Student information:** if the project involves students (lessons, feedback, family messages), the instructions should say to use placeholders such as Student A or [Student] in examples and materials, never names or initials, because initials can identify a student in a small class.
+- **Web pages and apps:** if the project will build something people use on a screen (a web page, tool, online form, dashboard or Apps Script web app), add this line under "How to work". Leave it out of every other project:
+
+  ```
+  When the main goals of the page or app are nearly done, and again before I share it or call it ready, ask whether I'd like you to run the accessibility checks (accessible-web skill). If I say yes, run them, offer the fixes and list what a person still needs to test.
+  ```
+
 - **Match length to need.** A personal writing helper might need 10 lines. A team project with a style guide, workflows and edge cases might need a page. Don't pad a simple one or truncate a complex one.
 ## Step 5: Deliver
  
@@ -112,7 +118,7 @@ Skills give Claude specialized know-how, such as building Word, Excel, PowerPoin
 - **Check what's already on.** Skills in your own list of available skills are already enabled, so don't tell the user to turn those on. At most, mention that they'll kick in automatically. If the session has a tool that lists or suggests skills the user can add, use it to find real candidates instead of guessing names.
 - **Say where to turn them on:** EVSC's optional skills are on Claude's Plugins page, under evsc-optional-skills; Part 5 of the EVSC staff guide shows the steps. Menu names change over time, so if the user can't find something, they can email EVSC Technology at webdesk@evsck12.com with the subject "Claude Pilot".
 - **Mention that skills are account-wide, not per-project.** Turning one on affects all of the user's chats. That's usually what they want, but they should know.
-There's usually no need to name skills inside the project instructions. Claude uses enabled skills on its own when a task calls for them, so naming them adds lines without changing behavior.
+There's usually no need to name skills inside the project instructions. Claude uses enabled skills on its own when a task calls for them, so naming them adds lines without changing behavior. The accessibility line in Step 4 is the exception, because it tells Claude when to ask.
  
 ## Step 6: Refine
  

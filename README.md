@@ -16,6 +16,7 @@ District skills for EVSC staff using Claude Desktop, in two sets:
 | family-communication | Drafts clear, warm messages for parents and guardians: emails, newsletters, notices and replies to concerns. |
 | family-translation | Translates family messages into other languages, keeping names, dates and details exact, with a back-translation to check. |
 | accessible-docs | Checks documents, slides and emails for accessibility and writes alt text, with fixes for Google Docs and Word. |
+| accessible-web | Checks web pages, online forms and apps for accessibility before people use them, offers fixes, and lists what a person still needs to test. |
 
 ## Optional skills
 

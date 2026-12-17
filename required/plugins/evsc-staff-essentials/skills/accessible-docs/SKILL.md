@@ -1,6 +1,6 @@
 ---
 name: accessible-docs
-description: Use when a staff member asks to make a document, slide deck, flyer, email, web page, form or PDF accessible, check it for accessibility, write alt text for an image or chart, improve readability or plain language, or prepare something for a student or family member who uses a screen reader.
+description: Use when a staff member asks to make a document, slide deck, flyer, email, form or PDF accessible, check it for accessibility, write alt text for an image or chart, improve readability or plain language, or prepare something for a student or family member who uses a screen reader. For web pages and apps, use accessible-web.
 ---
 
 # Accessible documents

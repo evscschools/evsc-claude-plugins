@@ -1,6 +1,6 @@
 ---
 name: family-translation
-description: Use when a staff member asks to translate a message, letter, newsletter, form, flyer or notice for families into another language, or to translate a family's reply into English, or asks whether a translation reads naturally.
+description: Use when a staff member asks to translate a message, letter, newsletter, form, flyer or notice for families into another language, or to translate a family's reply into English (including one that came in through TalkingPoints), or asks whether a translation reads naturally.
 ---
 
 # Family translation
